@@ -1,0 +1,8 @@
+[build-system]
+requires = ["maturin>=1,<2"]
+build-backend = "maturin"
+
+[project]
+name = "rust-numpy-demo"
+version = "0.1.0"
+dependencies = ["numpy"]

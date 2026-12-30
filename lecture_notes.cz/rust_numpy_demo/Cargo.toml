@@ -1,0 +1,12 @@
+[package]
+name = "rust_numpy_demo"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rust_numpy_demo"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = "0.30"
+numpy = "0.30"

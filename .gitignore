@@ -111,3 +111,10 @@ ENV/
 env/
 env.bak/
 venv.bak/
+
+# Share only the project skill link under local Claude settings.
+!/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/teach-notebook
