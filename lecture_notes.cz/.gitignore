@@ -17,3 +17,9 @@ my_tasks.py
 parallel_functions.c
 parallel_functions.pyx
 vypocet.log
+
+# Files generated when running notebooks
+/mpitest.py
+/mpitest_async.py
+/numpy_mpi.py
+/octave-workspace
