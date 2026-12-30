@@ -1,0 +1,84 @@
+{
+  "050_zakladni-syntaxe.ipynb": {
+    "10": [
+      "a = cos(pi / 2)             # tohle asi nebude fungovat --> výjimka",
+      "NameError"
+    ],
+    "41": [
+      "def trapezoid_area(...):\n    ...\n\nS = trapezoid_area(a, b, v)",
+      "SyntaxError"
+    ]
+  },
+  "070_kontejnery.ipynb": {
+    "8": [
+      "tuple1[0] = \"b\"          # Vyhodí výjimku",
+      "TypeError"
+    ],
+    "32": [
+      "a, b, c = (1, 2, 3, 4, 5, 6)",
+      "ValueError"
+    ],
+    "67": [
+      "print(l.index(\"B\"))",
+      "ValueError"
+    ],
+    "73": [
+      "slovnik[100]           # Neexistující klíč -> vyhodí výjimku",
+      "KeyError"
+    ],
+    "81": [
+      "{0}[0]                                           # Nelze indexovat",
+      "TypeError"
+    ],
+    "93": [
+      "o = 1, 1, 2, 2, \"3\"\nsum(o)",
+      "TypeError"
+    ]
+  },
+  "080_objektove-orientovane-programovani.ipynb": {
+    "24": [
+      "auto.ujed(auto, 100)                # Chyba! Všimněte si, na jaký počet argumentů si Python stěžuje.",
+      "TypeError"
+    ],
+    "34": [
+      "# Zkusíme, co nám udělá kontrola v \"setteru\" vlastnosti obsah\nkruh.obsah = \"Asi jako největší český rybník, který se jmenuje Rožmberk.\"",
+      "TypeError"
+    ],
+    "35": [
+      "# A další nesmyslná operace, které naše vlastnost zabrání\ndel kruh.obsah",
+      "Exception"
+    ],
+    "45": [
+      "nemocny.oprav_televizi()           # Nemocný neumí opravit televizi\n# A elektrikář neumí kýchnout",
+      "AttributeError"
+    ]
+  },
+  "090_iteratory-a-generatory.ipynb": {
+    "73": [
+      "next(g)",
+      "StopIteration"
+    ]
+  },
+  "120_vyjimky.ipynb": {
+    "4": [
+      "1/0",
+      "ZeroDivisionError"
+    ]
+  },
+  "170_zaklady-numpy.ipynb": {
+    "24": [
+      "matrix[0, 0] = \"hello\"",
+      "ValueError"
+    ],
+    "227": [
+      "# toto bychom chtěli, ale asi to nebude fungovat\ntheta(np.array([-3, -2, -1, 0, 1, 2, 3]))",
+      "ValueError"
+    ]
+  },
+  "240_pandas_intro.ipynb": {
+    "116": [
+      "laser_incidents[\"Altitude\"].astype(int)",
+      "IntCastingNaNError"
+    ]
+  }
+}
